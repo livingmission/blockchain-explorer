@@ -15,3 +15,4 @@ services:
     volumes:
       - ./logs/:/app/logs/
       - ./dets/:/app/dets/
+      - ../genesis.json:/app/genesis.json:ro
